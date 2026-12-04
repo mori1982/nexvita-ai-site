@@ -14,7 +14,7 @@
   var PIXEL_ID = "1092369830292295";
   var CONSENT_KEY = "nv_consent_ads";
   var DEFAULT_CAMPAIGN = "sistema_sob_medida";
-  var WA_LINK = "https://wa.me/5511936244354?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20quero%20entender%20o%20sistema%20sob%20medida%20para%20a%20minha%20cl%C3%ADnica.";
+  var WA_LINK = "https://wa.me/5511936244354?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20NexVita%20e%20quero%20agendar%20o%20diagn%C3%B3stico%20gratuito%20de%20gest%C3%A3o.";
   var PRIVACY = "https://www.nexvita.com/privacidade/";
 
   /* ---------- Medição (somente produção + consentimento) ---------- */
